@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://detector-de-ia-kiran.netlify.app/sitemap.xml
